@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0c0d0f">
+
+  <title>Page Not Found | Garage Bros</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 25px;
+      display: grid;
+      place-items: center;
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Arial, sans-serif;
+      color: #f5f5f7;
+      background: radial-gradient(
+        ellipse at top,
+        #352819,
+        #0c0d0f 60%
+      );
+    }
+
+    main {
+      max-width: 600px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .logo {
+      width: 75px;
+      height: 75px;
+      border-radius: 21px;
+      margin: 0 auto;
+      background: #ff9f1c;
+      color: #0c0d0f;
+      display: grid;
+      place-items: center;
+    }
+
+    svg {
+      width: 43px;
+      height: 43px;
+    }
+
+    h1 {
+      font-size: clamp(80px, 18vw, 150px);
+      line-height: 1;
+      margin: 35px 0 15px;
+      color: #ff9f1c;
+      letter-spacing: -7px;
+    }
+
+    h2 {
+      font-size: 29px;
+    }
+
+    p {
+      color: #a4aab6;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    a {
+      display: inline-block;
+      margin: 10px 5px;
+      color: #ff9f1c;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    a.button {
+      padding: 14px 26px;
+      border-radius: 13px;
+      color: #0c0d0f;
+      background: #ff9f1c;
+    }
+
+    .brand {
+      margin-top: 40px;
+      font-weight: 800;
+      color: #f5f5f7;
+    }
+
+    button {
+      padding: 8px 15px;
+      background: #15171c;
+      color: #f5f5f7;
+      border: 1px solid #292d35;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+  </style>
+
+</head>
+
+<body>
+
+<main>
+
+  <div class="logo">
+
+    <svg viewBox="0 0 24 24"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="1.8"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         aria-hidden="true">
+
+      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.5-3.5a6 6 0 0 1-7.9 7.9l-7.2 7.2a2.1 2.1 0 0 1-3-3l7.2-7.2a6 6 0 0 1 7.9-7.9z"/>
+
+    </svg>
+
+  </div>
+
+  <h1>404</h1>
+
+  <h2 id="heading">Looks like we took a wrong turn.</h2>
+
+  <p id="description">
+    The page you're looking for may have moved
+    or no longer exists.
+  </p>
+
+  <a id="home-link" class="button" href="/">
+    Return Home
+  </a>
+
+  <a id="help-link" href="/support.html">
+    Visit Help Center
+  </a>
+
+  <p class="brand">Garage Bros</p>
+
+  <button id="language-button" type="button">Español</button>
+
+</main>
+
+<script>
+
+  // Return to the repository website root on GitHub Pages.
+
+  const pathParts = location.pathname.split("/").filter(Boolean);
+
+  const githubProjectSite =
+    location.hostname === "modernlabs-app.github.io" &&
+    pathParts.length > 0;
+
+  const base = githubProjectSite
+    ? "/" + pathParts[0] + "/"
+    : "/";
+
+  document.getElementById("home-link").href = base;
+  document.getElementById("help-link").href = base + "support.html";
+
+  let spanish = false;
+
+  try {
+    spanish = localStorage.getItem("gb-language") === "es";
+  } catch (error) {}
+
+  function setLanguage() {
+    document.documentElement.lang = spanish ? "es" : "en";
+
+    document.getElementById("heading").textContent = spanish
+      ? "Parece que tomamos un camino equivocado."
+      : "Looks like we took a wrong turn.";
+
+    document.getElementById("description").textContent = spanish
+      ? "Es posible que la página se haya movido o ya no exista."
+      : "The page you're looking for may have moved or no longer exists.";
+
+    document.getElementById("home-link").textContent = spanish
+      ? "Volver al inicio"
+      : "Return Home";
+
+    document.getElementById("help-link").textContent = spanish
+      ? "Centro de ayuda"
+      : "Visit Help Center";
+
+    document.getElementById("language-button").textContent = spanish
+      ? "English"
+      : "Español";
+
+    document.title = spanish
+      ? "Página no encontrada | Garage Bros"
+      : "Page Not Found | Garage Bros";
+  }
+
+  document.getElementById("language-button")
+    .addEventListener("click", () => {
+
+      spanish = !spanish;
+
+      try {
+        localStorage.setItem(
+          "gb-language",
+          spanish ? "es" : "en"
+        );
+      } catch (error) {}
+
+      setLanguage();
+    });
+
+  setLanguage();
+
+</script>
+
+</body>
+</html>
