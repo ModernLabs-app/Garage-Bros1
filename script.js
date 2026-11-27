@@ -202,7 +202,7 @@ const PLANS = [
     people: "Up to 4 people",
     peopleES: "Hasta 4 personas",
     monthly: 12.99,
-    yearly: 63.99,
+    yearly: 59.99,
     desc: "Full access for up to four people.",
     descES: "Acceso completo para hasta cuatro personas.",
     featured: true
