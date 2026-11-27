@@ -4,459 +4,341 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101216">
-  <meta name="description" content="Official Garage Bros Support and Help Center.">
-  <title>Support Center | Garage Bros</title>
+  <meta name="theme-color" content="#0c0d0f">
+  <meta name="description" content="Garage Bros is your digital vehicle maintenance log. Track services, expenses, reminders and vehicle history.">
+
+  <title>Garage Bros | Vehicle Maintenance Tracker</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 
-<body>
+<body data-page="home"
+      data-title-es="Garage Bros | Registro de mantenimiento">
 
-<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
 
-<header class="header">
-  <div class="navbar">
-    <a class="brand" href="index.html" aria-label="Garage Bros home">
-      <span class="brand-mark">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="m5 9 1.5-4h11L19 9M3 13v5m18-5v5M5 16h14M3 13l2-4h14l2 4v3H3zM7 13h1m8 0h1"/>
-        </svg>
-      </span>
-      <span>GARAGE<span class="accent">BROS</span></span>
-    </a>
+<main>
 
-    <nav aria-label="Main navigation">
-      <a href="index.html" aria-current="page">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms of Service</a>
-    </nav>
-  </div>
-</header>
+  <!-- HERO SECTION -->
 
-<main id="main" class="container">
+  <section class="hero">
+    <div class="container hero-grid">
 
-  <section class="hero support-hero">
+      <div>
+        <p class="eyebrow"
+           data-es="Tu registro digital de mantenimiento">
+          Your digital vehicle maintenance log
+        </p>
 
-    <p class="eyebrow">GARAGE BROS / OFFICIAL SUPPORT</p>
+        <h1>
+          <span data-es="Cada vehículo. Cada servicio.">
+            Every vehicle. Every service.
+          </span>
+          <span class="accent" data-es="Todo en un solo lugar.">
+            All in one place.
+          </span>
+        </h1>
 
-    <h1>How can we <span class="accent">help you?</span></h1>
+        <p class="lead"
+           data-es="Registra el mantenimiento, controla tus gastos, anticipa reparaciones y conserva el historial de todos tus vehículos con Garage Bros.">
+          Track maintenance, manage expenses, stay ahead of
+          repairs and preserve the history of every vehicle
+          with Garage Bros.
+        </p>
 
-    <p class="hero-description">
-      Everything you need to manage your garage, stay on top
-      of maintenance and make the most of Garage Bros.
-    </p>
+        <div class="button-row">
+          <a class="button" href="about.html"
+             data-es="Explorar funciones">
+            Explore Features
+          </a>
 
-    <div class="search-wrap" id="search-wrap" hidden>
-      <label for="search" class="sr-only">
-        Search frequently asked questions
-      </label>
+          <a class="button secondary" href="plans.html"
+             data-es="Ver planes">
+            View Plans
+          </a>
 
-      <svg viewBox="0 0 24 24" fill="none"
-           stroke="currentColor" stroke-width="1.8"
-           aria-hidden="true">
-        <circle cx="10" cy="10" r="6"/>
-        <path d="m15 15 5 5"/>
-      </svg>
+          <a class="button" data-app-store hidden
+             data-es="Descargar en App Store">
+            Download on the App Store
+          </a>
+        </div>
 
-      <input id="search" type="search"
-             placeholder="Search for answers..."
-             autocomplete="off"
-             aria-controls="faq-list">
+        <p class="muted small" style="margin-top:20px"
+           data-es="Diseñado para propietarios de vehículos, entusiastas y conductores de todos los días.">
+          Built for vehicle owners, enthusiasts and everyday drivers.
+        </p>
+      </div>
+
+      <!-- SAMPLE APP PREVIEW -->
+
+      <div>
+        <div class="device">
+
+          <div class="device-camera"></div>
+
+          <p class="eyebrow" data-es="Registro del garaje">
+            Garage Log
+          </p>
+
+          <h2 data-es="Mi garaje">My Garage</h2>
+
+          <div class="vehicle-card">
+
+            <div class="icon-box" data-icon="car"></div>
+
+            <h3>Daily</h3>
+
+            <p class="muted">2010 Honda Accord EX-L</p>
+
+            <div class="metrics">
+
+              <div>
+                <span class="metric-label" data-es="Odómetro">
+                  Odometer
+                </span>
+                <span class="metric-value">100,000 mi</span>
+              </div>
+
+              <div>
+                <span class="metric-label" data-es="Servicios">
+                  Services
+                </span>
+                <span class="metric-value">1</span>
+              </div>
+
+              <div>
+                <span class="metric-label" data-es="Gastos">
+                  Spent
+                </span>
+                <span class="metric-value">$50</span>
+              </div>
+
+            </div>
+
+            <span class="demo-action" data-es="Registrar servicio">
+              + Log service
+            </span>
+          </div>
+
+          <h3 data-es="Próximo mantenimiento">
+            Upcoming Maintenance
+          </h3>
+
+          <div class="reminder">
+            <strong data-es="Cambio de aceite">Oil Change</strong>
+
+            <p class="muted small"
+               data-es="Vence a las 103,000 millas">
+              Due at 103,000 mi
+            </p>
+
+            <div class="progress-track">
+              <div class="progress-fill"></div>
+            </div>
+          </div>
+
+          <div class="device-tabs">
+            <span class="accent" data-es="Garaje">Garage</span>
+            <span data-es="Historial">History</span>
+            <span data-es="Exportar">Export</span>
+          </div>
+
+        </div>
+
+        <p class="device-label"
+           data-es="Vista ilustrativa con datos de ejemplo.">
+          Illustrative app preview using sample data.
+        </p>
+      </div>
+
     </div>
-
   </section>
 
-  <section class="section" id="categories">
+  <!-- FEATURES -->
 
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">HELP CENTER</p>
-        <h2>Browse by category</h2>
-      </div>
-      <p>Find the information you need.</p>
+  <section class="section container">
+
+    <div class="section-heading center">
+      <p class="eyebrow" data-es="Todo lo que necesitas">
+        Everything you need
+      </p>
+
+      <h2 data-es="Una forma más inteligente de cuidar tus vehículos.">
+        A smarter way to care for your vehicles.
+      </h2>
+
+      <p data-es="Organiza tu mantenimiento desde el primer cambio de aceite hasta la próxima reparación importante.">
+        From your first oil change to your next major repair,
+        keep everything organized.
+      </p>
     </div>
 
     <div class="grid">
 
-      <a class="tile" href="#vehicles">
-        <span class="tile-icon">
-          <svg viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.7"
-               stroke-linecap="round" stroke-linejoin="round">
-            <path d="m5 9 1.5-4h11L19 9M3 13v5m18-5v5M5 16h14M3 13l2-4h14l2 4v3H3zM7 13h1m8 0h1"/>
-          </svg>
-        </span>
-        <h3>My garage</h3>
-        <p>Vehicles, service history and offline access.</p>
-        <span class="tile-arrow">↗</span>
-      </a>
+      <article class="card">
+        <div class="icon-box" data-icon="car"></div>
+        <h3 data-es="Todos tus vehículos">All Your Vehicles</h3>
+        <p data-es="Organiza tus automóviles, camionetas y motocicletas en un garaje digital.">
+          Organize your cars, trucks and motorcycles in one
+          convenient digital garage.
+        </p>
+      </article>
 
-      <a class="tile" href="#maintenance">
-        <span class="tile-icon">
-          <svg viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.7"
-               stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 6a6 6 0 0 0-7 8L3 18l3 3 4-4a6 6 0 0 0 8-7l-4 4-4-4z"/>
-          </svg>
-        </span>
-        <h3>Maintenance &amp; records</h3>
-        <p>Service entries, photos and upcoming reminders.</p>
-        <span class="tile-arrow">↗</span>
-      </a>
+      <article class="card">
+        <div class="icon-box" data-icon="history"></div>
+        <h3 data-es="Historial de servicios">Service History</h3>
+        <p data-es="Registra cambios de aceite, neumáticos, frenos y otros trabajos de mantenimiento.">
+          Record oil changes, tires, brakes and other maintenance
+          services.
+        </p>
+      </article>
 
-      <a class="tile" href="#sharing">
-        <span class="tile-icon">
-          <svg viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.7">
-            <circle cx="6" cy="12" r="3"/>
-            <circle cx="18" cy="5" r="3"/>
-            <circle cx="18" cy="19" r="3"/>
-            <path d="m9 10 6-4m-6 8 6 4"/>
-          </svg>
-        </span>
-        <h3>Sharing &amp; reports</h3>
-        <p>Sealed records, share links and plan invitations.</p>
-        <span class="tile-arrow">↗</span>
-      </a>
+      <article class="card">
+        <div class="icon-box" data-icon="bell"></div>
+        <h3 data-es="Recordatorios">Maintenance Reminders</h3>
+        <p data-es="Consulta los próximos servicios por fecha y kilometraje y configura recordatorios.">
+          Track upcoming services by date and mileage, and
+          configure maintenance reminders.
+        </p>
+      </article>
 
-      <a class="tile" href="#plans">
-        <span class="tile-icon">
-          <svg viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.7">
-            <rect x="3" y="5" width="18" height="14" rx="3"/>
-            <path d="M3 10h18M7 15h3"/>
-          </svg>
-        </span>
-        <h3>Plans &amp; billing</h3>
-        <p>Subscriptions, cancellation and refunds.</p>
-        <span class="tile-arrow">↗</span>
-      </a>
+      <article class="card">
+        <div class="icon-box" data-icon="chart"></div>
+        <h3 data-es="Control de gastos">Expense Tracking</h3>
+        <p data-es="Consulta tus gastos de mantenimiento y los totales anuales de cada vehículo.">
+          See your maintenance expenses and yearly spending
+          totals for each vehicle.
+        </p>
+      </article>
 
-      <a class="tile" href="#account">
-        <span class="tile-icon">
-          <svg viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.7">
-            <circle cx="12" cy="8" r="4"/>
-            <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
-          </svg>
-        </span>
-        <h3>Account &amp; privacy</h3>
-        <p>Sign-in, personal data and account deletion.</p>
-        <span class="tile-arrow">↗</span>
-      </a>
+      <article class="card">
+        <div class="icon-box" data-icon="shield"></div>
+        <h3 data-es="Información de retiros">Recall Information</h3>
+        <p data-es="Consulta los retiros reportados para el modelo y accede a la información oficial de NHTSA.">
+          View reported model recalls and access official
+          NHTSA recall information.
+        </p>
+      </article>
 
-      <a class="tile" href="#technical">
-        <span class="tile-icon">
-          <svg viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.7">
-            <path d="M4 14v-3a8 8 0 0 1 16 0v3M4 12H3v6h4v-6zm16 0h1v6h-4v-6zm0 6v2h-6"/>
-          </svg>
-        </span>
-        <h3>Technical support</h3>
-        <p>Troubleshooting and getting in touch.</p>
-        <span class="tile-arrow">↗</span>
-      </a>
+      <article class="card">
+        <div class="icon-box" data-icon="file"></div>
+        <h3 data-es="Informes y registros">Reports &amp; Records</h3>
+        <p data-es="Exporta el historial de mantenimiento para tus archivos o compártelo cuando lo necesites.">
+          Export maintenance history for your own records
+          or share it when needed.
+        </p>
+      </article>
 
     </div>
+
+    <p class="muted small center" style="margin-top:18px"
+       data-es="Algunas funciones requieren un plan de pago.">
+      Some features require a paid plan.
+    </p>
+
   </section>
 
-  <section class="section faq" id="faq">
+  <!-- EVERYDAY OWNERSHIP -->
 
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">QUICK ANSWERS</p>
-        <h2>Frequently asked questions</h2>
+  <section class="section container">
+
+    <div class="grid two">
+
+      <article class="card">
+        <div class="icon-box" data-icon="wrench"></div>
+
+        <h2 data-es="Hecho para el uso diario">
+          Built for Everyday Ownership
+        </h2>
+
+        <p data-es="Ya sea que hagas tu propio mantenimiento o visites un taller, Garage Bros te ayuda a organizar lo que se hizo, cuándo se hizo y cuánto costó.">
+          Whether you perform your own maintenance or visit
+          a repair shop, Garage Bros helps you organize what
+          was done, when it was done and how much it cost.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon-box" data-icon="link"></div>
+
+        <h2 data-es="Tu historial te acompaña">
+          Take Your History With You
+        </h2>
+
+        <p data-es="Conserva tus registros para uso personal o comparte el historial con un comprador, mecánico o aseguradora cuando lo necesites.">
+          Keep records for personal use or share a maintenance
+          history with a buyer, mechanic or insurer when needed.
+        </p>
+
+        <p class="small"
+           data-es="Los registros no certifican el trabajo realizado ni el estado del vehículo.">
+          Records do not certify completed work or vehicle condition.
+        </p>
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- SUBSCRIPTION CALLOUT -->
+
+  <section class="section container">
+
+    <div class="callout center">
+
+      <p class="eyebrow" data-es="Planes flexibles">Flexible Plans</p>
+
+      <h2 data-es="Un plan para cada garaje.">
+        A plan for every garage.
+      </h2>
+
+      <p data-es="Comienza con tres meses gratis de funciones básicas o explora nuestros planes Single, Duo, Group y Family.">
+        Start with three months of free basic features or
+        explore our Single, Duo, Group and Family plans.
+      </p>
+
+      <div class="button-row">
+        <a class="button" href="plans.html"
+           data-es="Comparar planes">
+          Compare Plans
+        </a>
       </div>
-    </div>
-
-    <p id="search-status" role="status" class="search-status"></p>
-
-    <div id="faq-list">
-
-      <section class="faq-group" id="vehicles" data-group>
-
-        <h3>My garage</h3>
-
-        <details>
-          <summary>What is Garage Bros?</summary>
-          <p>
-            Garage Bros helps you organize your vehicles,
-            track routine maintenance and keep service
-            records, notes and photos in one place.
-            You can use it for everyday vehicle care and
-            optionally share your service history when
-            selling a vehicle.
-          </p>
-        </details>
-
-        <details>
-          <summary>Can I use Garage Bros offline?</summary>
-          <p>
-            Your garage and settings are saved on your
-            device so the app works offline. Synced data
-            is also kept in your account until you delete it.
-          </p>
-        </details>
-
-        <details>
-          <summary>Does deleting the app delete my account?</summary>
-          <p>
-            No. Deleting the app removes the local copy
-            from your device, but synced data remains
-            in your account until you delete it.
-          </p>
-        </details>
-
-      </section>
-
-      <section class="faq-group" id="maintenance" data-group>
-
-        <h3>Maintenance &amp; records</h3>
-
-        <details>
-          <summary>What can I record?</summary>
-          <p>
-            You can add vehicles, service records,
-            notes and photos to build your maintenance history.
-          </p>
-        </details>
-
-        <details>
-          <summary>How do maintenance reminders work?</summary>
-          <p>
-            If you allow notifications, Garage Bros sends
-            local reminders for upcoming service.
-            You can change notification permissions in
-            your device settings. Reminders are a convenience,
-            not a substitute for safety-critical maintenance.
-          </p>
-        </details>
-
-        <details>
-          <summary>Why does the app request photo or camera access?</summary>
-          <p>
-            The app may request access when you attach
-            pictures. You can manage these permissions
-            in your device settings.
-          </p>
-        </details>
-
-      </section>
-
-      <section class="faq-group" id="sharing" data-group>
-
-        <h3>Sharing &amp; reports</h3>
-
-        <details>
-          <summary>Can I share my service history with a buyer?</summary>
-          <p>
-            Yes. You can choose to create a share link or
-            report to share selected records. This is optional;
-            Garage Bros is also designed for regular
-            maintenance tracking.
-          </p>
-        </details>
-
-        <details>
-          <summary>What does a sealed or shared record mean?</summary>
-          <p>
-            Sealed or shared records show that an entry
-            existed and was not changed afterwards.
-            They do not certify the work performed
-            or the condition of a vehicle.
-          </p>
-        </details>
-
-        <details>
-          <summary>Can I share my paid plan with someone else?</summary>
-          <p>
-            If your paid plan includes extra people,
-            use the in-app invite feature. Each person
-            must use their own account; sharing your login
-            is not allowed.
-          </p>
-        </details>
-
-        <details>
-          <summary>Are my vehicle records private?</summary>
-          <p>
-            Your records are private to you unless you
-            choose to share them by creating a share link
-            or report, or inviting someone to your plan.
-            Only what you choose to share is shared.
-          </p>
-        </details>
-
-      </section>
-
-      <section class="faq-group" id="plans" data-group>
-
-        <h3>Plans &amp; billing</h3>
-
-        <details>
-          <summary>Who handles my subscription?</summary>
-          <p>
-            Purchases are handled by Apple.
-            Subscriptions renew automatically until
-            cancelled in your Apple Account settings.
-          </p>
-        </details>
-
-        <details>
-          <summary>How do I manage or cancel a subscription?</summary>
-          <p>
-            On your iPhone, open Settings, tap your Apple
-            Account name, then tap Subscriptions and select
-            Garage Bros. Follow the available options
-            to manage or cancel your subscription.
-          </p>
-        </details>
-
-        <details>
-          <summary>How do I request a refund?</summary>
-          <p>
-            Refunds are handled by Apple. You can request
-            a refund through
-            <a href="https://reportaproblem.apple.com/">
-              Apple's Report a Problem website
-            </a>.
-          </p>
-        </details>
-
-      </section>
-
-      <section class="faq-group" id="account" data-group>
-
-        <h3>Account &amp; privacy</h3>
-
-        <details>
-          <summary>How do I sign in?</summary>
-          <p>
-            Garage Bros supports sign-in methods such as
-            password, email code or Sign in with Apple.
-            Use the sign-in method associated with your account.
-          </p>
-        </details>
-
-        <details>
-          <summary>How do I request a copy of my data?</summary>
-          <p>
-            Use Support &amp; feedback inside the app
-            to request a copy or deletion of your data.
-          </p>
-        </details>
-
-        <details>
-          <summary>How do I delete my account?</summary>
-          <p>
-            Open the Account screen in Garage Bros
-            and use the account deletion option.
-            This removes your data from our servers
-            as described in the
-            <a href="privacy.html">Privacy Policy</a>.
-            Deleting the app alone does not delete your account.
-            If you have an active Apple subscription,
-            manage or cancel it separately in your
-            Apple Account settings.
-          </p>
-        </details>
-
-        <details>
-          <summary>What happens to recently deleted items?</summary>
-          <p>
-            Items in Recently deleted are removed
-            after a short period, as described
-            in the Privacy Policy.
-          </p>
-        </details>
-
-      </section>
-
-      <section class="faq-group" id="technical" data-group>
-
-        <h3>Technical support</h3>
-
-        <details>
-          <summary>What should I include when reporting an issue?</summary>
-          <p>
-            Describe the problem and, if possible,
-            include your device model, iOS version,
-            app version and steps to reproduce it.
-            Do not send passwords, verification codes
-            or payment details.
-          </p>
-        </details>
-
-        <details>
-          <summary>How can I contact Garage Bros?</summary>
-          <p>
-            Open Garage Bros and use Support &amp; feedback
-            inside the app. The team will reply there.
-          </p>
-        </details>
-
-      </section>
 
     </div>
-
-    <p id="no-results" class="empty" hidden>
-      No matching questions. Try another search
-      or see our contact options below.
-    </p>
 
   </section>
 
-  <section class="contact section" id="contact">
+  <!-- SUPPORT -->
 
-    <p class="eyebrow">WE ARE HERE TO HELP</p>
+  <section class="section container" id="contact">
 
-    <h2>Still need assistance?</h2>
+    <div class="section-heading center">
+      <h2 data-es="Estamos aquí para ayudarte.">
+        We're here to help.
+      </h2>
 
-    <p>
-      For questions, technical issues or feedback,
-      open Garage Bros and use
-      <strong>Support &amp; feedback</strong>
-      inside the app. Our team will reply there.
-    </p>
-
-    <div class="contact-steps">
-      <span>1. Open Garage Bros</span>
-      <span>2. Open Support &amp; feedback</span>
-      <span>3. Send your message</span>
+      <p data-es="Explora nuestras guías, preguntas frecuentes e información sobre tu cuenta.">
+        Explore our guides, frequently asked questions
+        and account information.
+      </p>
     </div>
 
-    <!-- Add your public support email here when available. -->
+    <div class="grid two">
 
-    <p class="contact-note">
-      For Apple billing issues, visit
-      <a href="https://reportaproblem.apple.com/">
-        Apple's Report a Problem website
-      </a>.
-    </p>
-
-  </section>
-
-  <section class="section">
-
-    <div class="section-heading">
-      <div>
-        <p class="eyebrow">TRANSPARENCY</p>
-        <h2>Legal information</h2>
-      </div>
-    </div>
-
-    <div class="grid legal-grid">
-
-      <a class="tile" href="privacy.html">
-        <h3>Privacy Policy</h3>
-        <p>How we collect, use and protect your information.</p>
-        <span class="tile-arrow">↗</span>
+      <a class="card" href="get-started.html">
+        <div class="icon-box" data-icon="book"></div>
+        <h3 data-es="Comenzar">Get Started</h3>
+        <p data-es="Aprende a agregar un vehículo y registrar tu primer servicio.">
+          Learn how to add a vehicle and log your first service.
+        </p>
       </a>
 
-      <a class="tile" href="terms.html">
-        <h3>Terms of Service</h3>
-        <p>The terms governing your use of Garage Bros.</p>
-        <span class="tile-arrow">↗</span>
+      <a class="card" href="support.html">
+        <div class="icon-box" data-icon="message"></div>
+        <h3 data-es="Centro de ayuda">Help Center</h3>
+        <p data-es="Encuentra respuestas y asistencia para Garage Bros.">
+          Find answers and assistance for Garage Bros.
+        </p>
       </a>
 
     </div>
@@ -465,81 +347,7 @@
 
 </main>
 
-<footer class="footer">
-  <div class="footer-inner">
-
-    <div>
-      <a class="brand" href="index.html">
-        GARAGE<span class="accent">BROS</span>
-      </a>
-      <p>Your garage. Your history.</p>
-    </div>
-
-    <div class="footer-links">
-      <a href="index.html">Support</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms of Service</a>
-    </div>
-
-    <p class="copyright">
-      &copy; 2026 Garage Bros. All rights reserved.
-    </p>
-
-  </div>
-</footer>
-
-<script>
-  (() => {
-    const input = document.getElementById('search');
-    const groups = [...document.querySelectorAll('[data-group]')];
-    const status = document.getElementById('search-status');
-    const empty = document.getElementById('no-results');
-
-    document.getElementById('search-wrap').hidden = false;
-
-    function filter() {
-      const query = input.value.toLowerCase().trim();
-      let total = 0;
-
-      groups.forEach(group => {
-        let count = 0;
-        const heading = group.querySelector('h3').textContent;
-
-        group.querySelectorAll('details').forEach(item => {
-          const haystack =
-            (heading + ' ' + item.textContent).toLowerCase();
-
-          const match = query.split(/\s+/).every(
-            word => haystack.includes(word)
-          );
-
-          item.hidden = !match;
-          item.open = Boolean(query && match);
-
-          if (match) count++;
-        });
-
-        group.hidden = count === 0;
-        total += count;
-      });
-
-      status.textContent = query
-        ? `${total} matching question${total === 1 ? '' : 's'}`
-        : '';
-
-      empty.hidden = total !== 0;
-    }
-
-    input.addEventListener('input', filter);
-
-    document.querySelectorAll('#categories a').forEach(link => {
-      link.addEventListener('click', () => {
-        input.value = '';
-        filter();
-      });
-    });
-  })();
-</script>
+<footer id="site-footer"></footer>
 
 </body>
 </html>
